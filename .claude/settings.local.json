@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv add:*)",
+      "Bash(python test_setup.py:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
